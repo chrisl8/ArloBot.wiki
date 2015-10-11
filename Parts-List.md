@@ -90,3 +90,8 @@ Remember that it is easy to dual boot Ubuntu with Windows, so you can always use
      * 4 (2 each) to attach HB-25 Mounting Brackets to Arlo Robot Base Kit deck
      * You will doubtless find other uses for these screws that work so well with the pre-drilled holes in the Arlo deck, so get a bunch of them.
 * Nylon Spacers - I also suggest getting some short plastic/nylon spacers to put under the Activity Board, so that you can gently tighten the screws without pressing the board against the deck.
+
+## USB Controlled Relay
+* [SainSmart USB Eight Channel Relay Board](http://www.amazon.com/SainSmart-Eight-Channel-Relay-Automation/dp/B0093Y89DE/)
+     * This isn't required, but its use is built into my code and it will make your life so much easier. Without it you will be fussing with turning the robot's motors on and off at just the right time. With it the motor startup will be automatic and you can bring up the robot remotely.
+     * There is also a 4 port version that is smaller and a little cheaper. I haven't tried it, and the code will have to be modified to work with it, but I can help you with that and then we can make it automatic for future users.
