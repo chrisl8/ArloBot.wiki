@@ -5,11 +5,11 @@ I will include links where I can find them to possible sources, although some sm
 
 ## [Arlo Robotic Platform System from Parallax](https://www.parallax.com/product/arlo-robotic-platform-system)
 The majority of the robot I use is just an [Arlo Robotic Platform](https://www.parallax.com/product/arlo-robotic-platform-system) from [Parallax](https://www.parallax.com/). [Parallax](https://www.parallax.com/) now sells a complete kit:  
-* [Arlo Complete Robot System](https://www.parallax.com/product/28966)     $1,195.00
+* [Arlo Complete Robot System](https://www.parallax.com/product/28966)     $1,195.00  
 NOTE: This kit uses a new motor control board called the "DHB-10 Dual H-Bridge 10 Amp Motor Controller" instead of the HB-25s that were previously used. My robot has HB25s. I am committed to supporting the DHB-10, but since I do not have one I cannot guarantee that it works yet. If you have trouble with it working with my code contact me and we can work together on sorting out the differences. I am also confident that Parallax will help us on that.
 
 ## 3D Sensor
-ROS needs a "LIDAR" or "Laser Scanner", but they are expensive, so the TurtleBot, and our robot, uses a 3D camera sensor instead. This can be either an XBox 360 Kinect or an Asus XTION PRO LIVE/B/U Depth Sensor  
+ROS needs a "LIDAR" or "Laser Scanner", but they are expensive, so the TurtleBot, and our robot, uses a 3D camera sensor instead. This can be either an XBox 360 Kinect or an Asus XTION PRO LIVE/B/U Depth Sensor or maybe an Orbbec Astra  
 **NOTE: The XBox ONE sensor will not work.** Although I've seen rumors online that it may be supported? Do some research.  
 I suggest looking on Ebay for a Kinect sensor.
 * [Kinect 360 Sensor on Ebay](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=kinect+360&rt=nc&LH_BIN=1)     $40 (guess)
@@ -26,12 +26,13 @@ I suggest looking on Ebay for a Kinect sensor.
           * Runs off of USB power
      * These MAY BE out of production, but they seem to show up again periodically. Just keep checking back.
 
-** OR **
+**OR**
 
 * [Orbbec Astra](https://orbbec3d.com/product-astra/)     $149  
      * TurtleBot is experimenting with using the Orbbec Astra 3D camera: http://discourse.ros.org/t/new-depth-sensor-orbbec-astra-call-for-testing/252
      * I do not have one of these, and the support is still experimental, but I think this camera is the future direction for ROS. I would recommend it.
      * Please check out this link and the links on it for more details: http://discourse.ros.org/t/new-depth-sensor-orbbec-astra-call-for-testing/252
+     * I am not sure which "version" of the camera is best. I think you do **NOT** want the "S" version, but do some research and check the above link for more details.
 
 ## Laptop Computer     $200 to $300
 ROS Runs on Ubuntu on a PC. It doesn't work on Android or Raspberry Pi. Maybe someday, but right now that is not going to accomplish the task.  
@@ -40,7 +41,7 @@ The TurtleBot comes with an [ASUS “Netbook”](http://netbooksspecs.blogspot.c
      * This is what I bought. Obviously buying a laptop on Ebay is a crap shoot. Fortunately if it is beat up, or the keyboard or touch pad are broken that is ok.  
 
 If you have an old laptop, or can borrow one, that is the best way to get started. Once you figure out what you want, then keep an eye on Amazon and/or Ebay for one you can buy.  
-Remember that it is easy to dual boot Ubuntu with Windows, so you can always use a laptop that has to perform other duties to also run on the laptop.
+Remember that it is easy to dual boot Ubuntu with Windows, so you can always use a laptop that has to perform other duties to also run on the robot.
 
 ## Wire and Connectors - Is this included in the Arlo Complete Kit?
 * Wire from batteries to Arlo Power Distribution Board for 10 Amp 12V power.
