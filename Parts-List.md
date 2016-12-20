@@ -1,7 +1,6 @@
 # Minimum build ~$1,500
 I estimate that the absolute minimum cost is going to be $1,500. Here I have included the minimum parts list with prices where I can.  
-This is the minimum cheapest build that will function. Upgrades and improvements will be on the next page.
-I will include links where I can find them to possible sources, although some small items I obtained locally from [Radio Shack](http://comingsoon.radioshack.com/store-locator) and/or [Ace Hardware](http://www.acehardware.com/mystore/storeLocator.jsp).
+Now that Parallax sells the Arlo Robotic Platform as a kit this list is much less complicated or important.
 
 ## [Arlo Robotic Platform System from Parallax](https://www.parallax.com/product/arlo-robotic-platform-system)
 The majority of the robot I use is just an [Arlo Robotic Platform](https://www.parallax.com/product/arlo-robotic-platform-system) from [Parallax](https://www.parallax.com/). [Parallax](https://www.parallax.com/) now sells a complete kit:  
