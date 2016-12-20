@@ -43,7 +43,7 @@ The TurtleBot comes with an [ASUS “Netbook”](http://netbooksspecs.blogspot.c
 If you have an old laptop, or can borrow one, that is the best way to get started. Once you figure out what you want, then keep an eye on Amazon and/or Ebay for one you can buy.  
 Remember that it is easy to dual boot Ubuntu with Windows, so you can always use a laptop that has to perform other duties to also run on the robot.
 
-## USB Controlled Relay - OPTIONAL
+## USB Controlled Relay - 100% OPTIONAL
 * [SainSmart USB Eight Channel Relay Board](http://www.amazon.com/SainSmart-Eight-Channel-Relay-Automation/dp/B0093Y89DE/)
-     * This isn't required, but its use is built into my code and it will make your life so much easier. Without it you will be fussing with turning the robot's motors on and off at just the right time. <- This may not be true of the new DHB-10?  With it the motor startup will be automatic and you can bring up the robot remotely.
+     * This isn't required, and with the new DHB-10 motor controller it is even less important. However, it is built into my code and you can use it for doing nifty things on your robot later.
      * There is also a 4 port version that is smaller and a little cheaper. I haven't tried it, and the code will have to be modified to work with it, but I can help you with that and then we can make it automatic for future users.
