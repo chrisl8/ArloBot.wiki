@@ -4,7 +4,7 @@ Now that Parallax sells the Arlo Robotic Platform as a kit this list is much les
 
 ## [Arlo Robotic Platform System from Parallax](https://www.parallax.com/product/arlo-robotic-platform-system)
 The majority of the robot I use is just an [Arlo Robotic Platform](https://www.parallax.com/product/arlo-robotic-platform-system) from [Parallax](https://www.parallax.com/). [Parallax](https://www.parallax.com/) now sells a complete kit:  
-* [Arlo Complete Robot System](https://www.parallax.com/product/28966)     $1,195.00  
+* [Arlo Complete Robot System](https://www.parallax.com/product/28966)     $995.00  
 NOTE: This kit uses a new motor control board called the "DHB-10 Dual H-Bridge 10 Amp Motor Controller" instead of the HB-25s that were previously used. Thanks to a generous donation my robot now has this controller too, so my code should be 100% compatible with this system.
 
 ## 3D Sensor
