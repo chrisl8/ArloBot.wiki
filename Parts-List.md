@@ -41,7 +41,7 @@ NOTE: The Asus MUST be the "LIVE" version!
      * [RPLIDAR A3](http://www.slamtec.com/en/Lidar/A3)  
 A couple of people on the [ROS for Arlbot Google Group](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/ros-for-arlobot/jmHW2sj7duc/Ha7wPpUOAgAJ) have had success with the A1 and A2 model on their robots.  
 Each one is more expensive than the previous, but has higher resolution.  
-This is the my next direction.
+** I intend to purchase an RPLIDAR A3 soon and integrate it into my code. **
 
 * NOT recommended:
      * Scanse Sweep - Resolution is too low.
