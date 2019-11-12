@@ -1,16 +1,16 @@
 # Minimum build ~$1,500
 I estimate that the absolute minimum cost is going to be $1,500. Here I have included the minimum parts list with prices where I can.  
-Now that Parallax sells the Arlo Robotic Platform as a kit this list is much less complicated or important.
+Because Parallax sells the Arlo Robotic Platform as a kit this list is fairly short.
 
 ## [Arlo Robotic Platform System from Parallax](https://www.parallax.com/product/arlo-robotic-platform-system)
-The majority of the robot I use is just an [Arlo Robotic Platform](https://www.parallax.com/product/arlo-robotic-platform-system) from [Parallax](https://www.parallax.com/). [Parallax](https://www.parallax.com/) now sells a complete kit:  
+The majority of the robot I use is just an [Arlo Robotic Platform](https://www.parallax.com/product/arlo-robotic-platform-system) from [Parallax](https://www.parallax.com/). [Parallax](https://www.parallax.com/) which is sold as a complete kit:  
 * [Arlo Complete Robot System](https://www.parallax.com/product/28966)     $995.00  
-NOTE: This kit uses a new motor control board called the "DHB-10 Dual H-Bridge 10 Amp Motor Controller" instead of the HB-25s that were previously used. Thanks to a generous donation my robot now has this controller too, so my code should be 100% compatible with this system.
 
 ## 3D Sensor
 ROS needs a "LIDAR" or "Laser Scanner", but they are expensive, so the TurtleBot, and our robot, uses a 3D camera sensor instead. This can be either an XBox 360 Kinect or an Asus XTION PRO LIVE/B/U Depth Sensor or maybe an Orbbec Astra  
 **NOTE: The XBox ONE sensor will not work.** Although I've seen rumors online that it may be supported? Do some research.  
-I suggest looking on Ebay for a Kinect sensor.
+
+The old tried and true method has been to use a Kinect 360 Sensor. As of ROS Melodic, it is still functional.
 * [Kinect 360 Sensor on Ebay](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=kinect+360&rt=nc&LH_BIN=1)     $40 (guess)
      * You will need a splitter for power if the sensor you get does not include one:
 * [Xbox 360 Kinect AC Adapter/ Power Supply](http://www.amazon.com/gp/product/B004IXRXGY/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)     $11
@@ -18,24 +18,38 @@ I suggest looking on Ebay for a Kinect sensor.
 
 **OR**
 
-* [Asus XTION PRO LIVE/B/U USB 2.0 and USB 3.0 RGB and Depth Sensor](http://www.newegg.com/Product/Product.aspx?Item=N82E16826785030)     $169.99
-**NOTE: The Asus MUST be the "LIVE" version!**  
+* ~[Asus XTION PRO LIVE/B/U USB 2.0 and USB 3.0 RGB and Depth Sensor](http://www.newegg.com/Product/Product.aspx?Item=N82E16826785030)     $169.99~  
+**This item is discontinued. You might find one somewhere, but do not count on it.**  
+NOTE: The Asus MUST be the "LIVE" version!  
      * The main benefits of the Asus over the Kinect are:
           * Smaller
           * Runs off of USB power
-     * These MAY BE out of production, but they seem to show up again periodically. Just keep checking back.
 
 **OR**
 
 * [Orbbec Astra](https://orbbec3d.com/product-astra/)     $149  
      * TurtleBot is experimenting with using the Orbbec Astra 3D camera: http://discourse.ros.org/t/new-depth-sensor-orbbec-astra-call-for-testing/252
-     * I do not have one of these, and the support is still experimental, but I think this camera is the future direction for ROS. I would recommend it.
+     * I do not have one of these, and the support is still experimental, but I **think** this camera is the future direction for ROS.
      * Please check out this link and the links on it for more details: http://discourse.ros.org/t/new-depth-sensor-orbbec-astra-call-for-testing/252
      * I am not sure which "version" of the camera is best. I think you do **NOT** want the "S" version, but do some research and check the above link for more details.
 
+**OR**
+
+* Another direction is the SLAMTEC RPLIDAR rotating scanners.
+     * [RPLIDAR A1](http://www.slamtec.com/en/lidar/a1)
+     * [RPLIDAR A2](http://www.slamtec.com/en/Lidar/A2)
+     * [RPLIDAR A3](http://www.slamtec.com/en/Lidar/A3)  
+A couple of people on the [ROS for Arlbot Google Group](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/ros-for-arlobot/jmHW2sj7duc/Ha7wPpUOAgAJ) have had success with the A1 and A2 model on their robots.  
+Each one is more expensive than the previous, but has higher resolution.  
+This is the my next direction.
+
+* NOT recommended:
+     * Scanse Sweep - Resolution is too low.
+     * XV11 "Neato" Lidar from old vacuum cleaners - Resolution to low and rotation not stable.
+
 ## Laptop Computer     $200 to $300
-ROS Runs on Ubuntu on a PC. It doesn't work on Android or Raspberry Pi. Maybe someday, but right now that is not going to accomplish the task.  
-The TurtleBot comes with an [ASUS “Netbook”](http://netbooksspecs.blogspot.com/2012/01/asus-1215n-pu27-bk-specs.html?m=1) with an Atom N525 dual-core 1.8GHz CPU. While this works, I think it should be considered the absolute minimum for a usable laptop for ArloBot.
+ROS Runs on Ubuntu on a PC. My setup does **not** work on Android or Raspberry Pi.  
+The original TurtleBot came with an [ASUS “Netbook”](http://netbooksspecs.blogspot.com/2012/01/asus-1215n-pu27-bk-specs.html?m=1) with an Atom N525 dual-core 1.8GHz CPU. While this works, I think it should be considered the absolute minimum for a usable laptop for ArloBot.
 * [HP EliteBook 2760p from Ebay](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=HP+EliteBook+2760p&rt=nc&LH_BIN=1)     $250
      * This is what I bought. Obviously buying a laptop on Ebay is a crap shoot. Fortunately if it is beat up, or the keyboard or touch pad are broken that is ok.  
 
