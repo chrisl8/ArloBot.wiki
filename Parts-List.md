@@ -7,8 +7,22 @@ The majority of the robot I use is just an [Arlo Robotic Platform](https://www.p
 * [Arlo Complete Robot System](https://www.parallax.com/product/28966)     $995.00  
 
 ## 3D Sensor
-ROS needs a "LIDAR" or "Laser Scanner", but they are expensive, so the TurtleBot, and our robot, uses a 3D camera sensor instead. This can be either an XBox 360 Kinect or an Asus XTION PRO LIVE/B/U Depth Sensor or maybe an Orbbec Astra  
+ROS needs a "LIDAR" or "Laser Scanner", but they are expensive, so the TurtleBot uses a 3D camera sensor instead. This can be either an XBox 360 Kinect or an Asus XTION PRO LIVE/B/U Depth Sensor or maybe an Orbbec Astra.  
+Another option now is the new "rotary" scanners that, while similar to a "true LIDAR" are essentially a spinning single point distance measuring device. A few years ago these were expensive and returned poor resolution. They have improved a lot over the years though.  
 **NOTE: The XBox ONE sensor will not work.** Although I've seen rumors online that it may be supported? Do some research.  
+
+My **NEW** Recommendation:
+* SLAMTEC RPLIDAR rotating scanners.
+     * [RPLIDAR A1](http://www.slamtec.com/en/lidar/a1) - $100
+     * [RPLIDAR A2](http://www.slamtec.com/en/Lidar/A2) - $350
+     * [RPLIDAR A3](http://www.slamtec.com/en/Lidar/A3) - $600  
+
+I recently swapped out my Asus Xtion for an A3 SLAMTEC RPLIDAR, and it is far superior to the 3D Camera option. Largely due to the 360 degree view, but also the simplicity.
+
+A couple of people on the [ROS for Arlbot Google Group](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/ros-for-arlobot/jmHW2sj7duc/Ha7wPpUOAgAJ) have also had success with the A1 and A2 model on their robots.  
+Each one is more expensive than the previous, but has higher resolution. **The A2 is probably the right compromise.** The A1 will probably be fussy due to the resolution, and the A3 is likely overkill, although I certainly enjoy it myself.  
+
+**OR**
 
 The old tried and true method has been to use a Kinect 360 Sensor. As of ROS Melodic, it is still functional.
 * [Kinect 360 Sensor on Ebay](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=kinect+360&rt=nc&LH_BIN=1)     $40 (guess)
@@ -32,16 +46,6 @@ NOTE: The Asus MUST be the "LIVE" version!
      * I do not have one of these, and the support is still experimental, but I **think** this camera is the future direction for ROS.
      * Please check out this link and the links on it for more details: http://discourse.ros.org/t/new-depth-sensor-orbbec-astra-call-for-testing/252
      * I am not sure which "version" of the camera is best. I think you do **NOT** want the "S" version, but do some research and check the above link for more details.
-
-**OR**
-
-* Another direction is the SLAMTEC RPLIDAR rotating scanners.
-     * [RPLIDAR A1](http://www.slamtec.com/en/lidar/a1)
-     * [RPLIDAR A2](http://www.slamtec.com/en/Lidar/A2)
-     * [RPLIDAR A3](http://www.slamtec.com/en/Lidar/A3)  
-A couple of people on the [ROS for Arlbot Google Group](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/ros-for-arlobot/jmHW2sj7duc/Ha7wPpUOAgAJ) have had success with the A1 and A2 model on their robots.  
-Each one is more expensive than the previous, but has higher resolution.  
-**I intend to purchase an RPLIDAR A3 soon and integrate it into my code.**
 
 * NOT recommended:
      * Scanse Sweep - Resolution is too low.
