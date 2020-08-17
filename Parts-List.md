@@ -7,45 +7,20 @@ The majority of the robot I use is just an [Arlo Robotic Platform](https://www.p
 * [Arlo Complete Robot System](https://www.parallax.com/product/28966)     $995.00  
 
 ## 3D Sensor
-ROS needs a "LIDAR" or "Laser Scanner", but they are expensive, so the TurtleBot uses a 3D camera sensor instead. This can be either an XBox 360 Kinect or an Asus XTION PRO LIVE/B/U Depth Sensor or maybe an Orbbec Astra.  
-Another option now is the new "rotary" scanners that, while similar to a "true LIDAR" are essentially a spinning single point distance measuring device. A few years ago these were expensive and returned poor resolution. They have improved a lot over the years though.  
-**NOTE: The XBox ONE sensor will not work.** Although I've seen rumors online that it may be supported? Do some research.  
+ROS needs a "LIDAR" or "Laser Scanner". They are expensive, but there are some "rotary" scanners that are a less expensive option. While similar to a "true LIDAR", they are essentially a spinning single point distance measuring device. They are not as good as commercial lidar units, but they work.  
 
-My **NEW** Recommendation:
+My Recommendation:
 * SLAMTEC RPLIDAR rotating scanners.
      * [RPLIDAR A1](http://www.slamtec.com/en/lidar/a1) - $100
      * [RPLIDAR A2](http://www.slamtec.com/en/Lidar/A2) - $350
      * [RPLIDAR A3](http://www.slamtec.com/en/Lidar/A3) - $600  
 
-I recently swapped out my Asus Xtion for an A3 SLAMTEC RPLIDAR, and it is far superior to the 3D Camera option. Largely due to the 360 degree view, but also the simplicity.
+I use an A3 SLAMTEC RPLIDAR.
 
 A couple of people on the [ROS for Arlbot Google Group](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/ros-for-arlobot/jmHW2sj7duc/Ha7wPpUOAgAJ) have also had success with the A1 and A2 model on their robots.  
-Each one is more expensive than the previous, but has higher resolution. **The A2 is probably the right compromise.** The A1 will probably be fussy due to the resolution, and the A3 is likely overkill, although I certainly enjoy it myself.  
+Each one is more expensive than the previous, but has higher resolution. I can say the A3 works. I cannot offer advice on how well the A1 or A2 works, please research online before purchasing.  
 
-**OR**
-
-The old tried and true method has been to use a Kinect 360 Sensor. As of ROS Melodic, it is still functional.
-* [Kinect 360 Sensor on Ebay](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=kinect+360&rt=nc&LH_BIN=1)     $40 (guess)
-     * You will need a splitter for power if the sensor you get does not include one:
-* [Xbox 360 Kinect AC Adapter/ Power Supply](http://www.amazon.com/gp/product/B004IXRXGY/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)     $11
-     * You can cut the AC adapter off of this and wire it to 12 volts.
-
-**OR**
-
-* ~[Asus XTION PRO LIVE/B/U USB 2.0 and USB 3.0 RGB and Depth Sensor](http://www.newegg.com/Product/Product.aspx?Item=N82E16826785030)     $169.99~  
-**This item is discontinued. You might find one somewhere, but do not count on it.**  
-NOTE: The Asus MUST be the "LIVE" version!  
-     * The main benefits of the Asus over the Kinect are:
-          * Smaller
-          * Runs off of USB power
-
-**OR**
-
-* [Orbbec Astra](https://orbbec3d.com/product-astra/)     $149  
-     * TurtleBot is experimenting with using the Orbbec Astra 3D camera: http://discourse.ros.org/t/new-depth-sensor-orbbec-astra-call-for-testing/252
-     * I do not have one of these, and the support is still experimental, but I **think** this camera is the future direction for ROS.
-     * Please check out this link and the links on it for more details: http://discourse.ros.org/t/new-depth-sensor-orbbec-astra-call-for-testing/252
-     * I am not sure which "version" of the camera is best. I think you do **NOT** want the "S" version, but do some research and check the above link for more details.
+**NOTE: The old "use a 3D camera as a fake lidar" option once used on Turtlebot with a Kinect, etc. is no longer well supported. It worked well enough in Gmapping, but Gmapping is no longer maintained in ROS. Slam Toolbox is the default SLAM package for ROS2, and it has been proven to be fussy with the narrow field of view (FOV) of camera based sensors. The latest [Turtlebots](https://www.turtlebot.com/) use spinning rotary sensors.**
 
 * NOT recommended:
      * Scanse Sweep - Resolution is too low.
