@@ -24,7 +24,7 @@ Each one is more expensive than the previous, but has higher resolution. I can s
 
 * NOT recommended:
      * Scanse Sweep - Resolution is too low.
-     * XV11 "Neato" Lidar from old vacuum cleaners - Resolution to low and rotation not stable.
+     * XV11 "Neato" Lidar from old vacuum cleaners - Resolution too low and rotation not stable.
 
 ## Laptop Computer     $200 to $300
 ROS Runs on Ubuntu on a PC. My setup does **not** work on Android or Raspberry Pi.  
