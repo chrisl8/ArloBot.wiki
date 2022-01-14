@@ -59,3 +59,24 @@ Rviz should load momentarily.
 
 Just like on Linux, if you do NOT have it making a map yet, select "odom" as the "Fixed Frame",
 or if you do have the map maker running, then leave it or change Fixed From back to "map".
+
+---
+
+You can make a batch file to run that will start up Rviz easily just by double click it.
+
+Make a file anywhere, like your Desktop, called `Rviz.bat`. The name has to end in `.bat` but otherwise anything will work.
+
+Then put these contents in, replacing the IP's with the correct ones for you and replacing the path to `navigation.rviz` with the correct one:
+
+```
+call c:\opt\ros\noetic\x64\setup.bat
+set ROS_MASTER_URI=http://192.168.1.118:11311
+set ROS_HOSTNAME=192.168.1.45
+set ROS_IP=192.168.1.45
+c:\opt\ros\noetic\x64\bin\rviz.exe -d "c:\Users\chris\Downloads\navigation.rviz"
+
+```
+
+Note the use of `call` in the first line. This ensures the batch file runs the other batch file "inside" this one. Without using `call` it will just run the other batch file and exist without doing anything.
+
+Everything else is the same as if you ran it by hand.
